@@ -1,0 +1,185 @@
+<!-- ✅ menu.html (REPLACE the whole file with this) -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu | Bakery</title>
+  <link rel="icon" href="images/icon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Bakery Home">
+        <img src="images/logo.png" alt="Bakery Logo" class="brand-logo" />
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-controls="siteNav" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html">HOME</a>
+        <a class="nav-link active" href="menu.html">MENU</a>
+        <a class="nav-link" href="about.html">ABOUT</a>
+        <a class="nav-link" href="contact.html">CONTACT US</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-header" href="menu.html">ORDER NOW</a>
+
+        <button class="btn btn-icon" id="themeToggle" type="button" aria-label="Toggle dark mode">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M21 12.6A8.5 8.5 0 0 1 11.4 3a6.8 6.8 0 1 0 9.6 9.6Z"
+                  stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="container">
+      <h1 class="page-title">Our Menu</h1>
+      <p class="page-lead">Filter by category to explore our breads, cakes, and pastries—without refreshing the page.</p>
+
+      <div class="filter-bar" role="tablist" aria-label="Product filters">
+        <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button class="filter-btn" type="button" data-filter="bread" role="tab" aria-selected="false">Breads</button>
+        <button class="filter-btn" type="button" data-filter="cakes" role="tab" aria-selected="false">Cakes</button>
+        <button class="filter-btn" type="button" data-filter="pastries" role="tab" aria-selected="false">Pastries</button>
+      </div>
+
+      <section class="products" aria-label="Product grid">
+        <article class="product-card" data-category="bread">
+          <img src="images/9.png" alt="Country loaf" class="product-img" />
+          <div class="product-body">
+            <h3 class="product-title">Country Loaf</h3>
+            <p class="product-text">Crisp crust • Soft crumb • Slow fermented</p>
+            <span class="product-tag">Bread</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="bread">
+          <img src="images/hero1.jpg" alt="Sourdough selection" class="product-img" />
+          <div class="product-body">
+            <h3 class="product-title">Classic Sourdough</h3>
+            <p class="product-text">Tangy flavor • Natural starter • Fresh daily</p>
+            <span class="product-tag">Bread</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="bread">
+          <img src="images/bread.png" alt="Bread basket" class="product-img" />
+          <div class="product-body">
+            <h3 class="product-title">Brioche Buns</h3>
+            <p class="product-text">Buttery • Light • Perfect for sandwiches</p>
+            <span class="product-tag">Bread</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="cakes">
+          <img src="images/1.png" alt="Chocolate cake" class="product-img" />
+          <div class="product-body">
+            <h3 class="product-title">Chocolate Velvet</h3>
+            <p class="product-text">Rich cocoa • Silky cream • Elegant finish</p>
+            <span class="product-tag">Cake</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="cakes">
+          <img src="images/6.png" alt="Cupcake assortment" class="product-img" />
+          <div class="product-body">
+            <h3 class="product-title">Caramel Cupcakes</h3>
+            <p class="product-text">Soft sponge • Caramel swirl • Light frosting</p>
+            <span class="product-tag">Cake</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="cakes">
+          <img src="images/cakes.png" alt="Cake slice" class="product-img" />
+          <div class="product-body">
+            <h3 class="product-title">Vanilla Celebration</h3>
+            <p class="product-text">Classic vanilla • Smooth cream • Party-ready</p>
+            <span class="product-tag">Cake</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="pastries">
+          <img src="images/4.png" alt="Fruit tart" class="product-img" />
+          <div class="product-body">
+            <h3 class="product-title">Berry Tart</h3>
+            <p class="product-text">Crisp shell • Cream filling • Fresh berries</p>
+            <span class="product-tag">Pastry</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="pastries">
+          <img src="images/74.jpeg" alt="Assorted pastries" class="product-img" />
+          <div class="product-body">
+            <h3 class="product-title">Spiced Pastry Box</h3>
+            <p class="product-text">Seasonal selection • Premium flavors • Giftable</p>
+            <span class="product-tag">Pastry</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="pastries">
+          <img src="images/pastries.png" alt="Pastry selection" class="product-img" />
+          <div class="product-body">
+            <h3 class="product-title">Butter Pastries</h3>
+            <p class="product-text">Flaky layers • Golden bake • Delicate texture</p>
+            <span class="product-tag">Pastry</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="pastries">
+          <img src="images/3.png" alt="Dessert close-up" class="product-img" />
+          <div class="product-body">
+            <h3 class="product-title">Chef’s Special</h3>
+            <p class="product-text">Rotating flavors • Limited batch • Hand-finished</p>
+            <span class="product-tag">Pastry</span>
+          </div>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="footer-logo" href="index.html" aria-label="Bakery Home">
+            <img src="images/logo.png" alt="Bakery Logo" />
+          </a>
+          <p>Handcrafted with love since 2024. Your daily dose of fresh happiness, baked from scratch with the finest ingredients to brighten every moment.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="contact.html">Find Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul class="footer-contact">
+            <li>123 Bakery Street, Food City</li>
+            <li><a href="mailto:info@bakery.com">info@bakery.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+      <div class="footer-bottom">© 2024 Bakery Co. All Rights Reserved.</div>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Artisan Bakery</title>
+  <link rel="icon" href="images/icon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- HEADER (replace your existing header with this) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Bakery Home">
+        <!-- Update the path if needed -->
+        <img class="brand-logo" src="images/logo.png" alt="Bakery logo" />
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a class="nav-link active" href="index.html">HOME</a>
+        <a class="nav-link" href="menu.html">MENU</a>
+        <a class="nav-link" href="about.html">ABOUT</a>
+        <a class="nav-link" href="contact.html">CONTACT US</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-header" href="menu.html">ORDER NOW</a>
+
+        <!-- Dark mode button NEXT to Order Now -->
+        <button id="themeToggle" class="btn btn-icon" type="button" aria-label="Toggle dark mode">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M21 15.6A8.6 8.6 0 0 1 8.4 3a.9.9 0 0 0-1.2-1.1A10.3 10.3 0 1 0 22.1 16.8a.9.9 0 0 0-1.1-1.2Z"
+              fill="currentColor"
+            />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN / HERO (replace your current main section/hero with this) -->
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-banner" role="img" aria-label="Fresh breads on a wooden table">
+          <!-- Update the path if needed -->
+          <div class="hero-bg" style="background-image:url('images/hero1.jpg');"></div>
+
+          <article class="hero-card" aria-label="Hero promotion">
+            <p class="hero-kicker">PREMIUM QUALITY BAKES</p>
+
+            <h1 class="hero-title">
+              Freshly Baked,<br />
+              Just for You!
+            </h1>
+
+            <p class="hero-text">
+              Experience the taste of artisan craftsmanship in every bite.
+              Our breads and pastries are made with the finest ingredients.
+            </p>
+
+            <a class="btn btn-hero" href="menu.html">ORDER NOW</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+    <!-- WHY CHOOSE US -->
+    <section class="why-choose" id="why">
+      <div class="why-head">
+        <img class="why-icon" src="images/icon.png" alt="" />
+        <h2>Why Choose Us?</h2>
+        <p>
+          We combine traditional French techniques with the freshest local ingredients<br />
+          to bring you a unique bakery experience every single morning.
+        </p>
+      </div>
+
+      <div class="why-grid">
+        <article class="why-card">
+          <img class="why-img" src="images/bread.png" alt="Artisan Breads" />
+          <div class="why-body">
+            <h3>Artisan Breads</h3>
+            <p>Traditional sourdough baked daily.</p>
+            <a class="why-btn" href="menu.html">VIEW MORE</a>
+          </div>
+        </article>
+
+        <article class="why-card">
+          <img class="why-img" src="images/pastries.png" alt="Sweet Pastries" />
+          <div class="why-body">
+            <h3>Sweet Pastries</h3>
+            <p>Delicate croissants and danishes.</p>
+            <a class="why-btn" href="menu.html">VIEW MORE</a>
+          </div>
+        </article>
+
+        <article class="why-card">
+          <img class="why-img" src="images/cakes.png" alt="Custom Cakes" />
+          <div class="why-body">
+            <h3>Custom Cakes</h3>
+            <p>Designed for your special occasions.</p>
+            <a class="why-btn" href="menu.html">VIEW MORE</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+
+    <!-- VISIT US -->
+    <section class="visit" id="visit">
+      <div class="visit__container">
+        <div class="visit__content">
+          <h2 class="visit__title">Visit Us Today</h2>
+
+          <p class="visit__text">
+            Indulge in our freshly baked cookies and handcrafted cupcakes, made daily with
+            the finest chocolate and cream. Perfect for a sweet mid-day treat or a gift for
+            someone special, every bite is a moment of pure joy.
+          </p>
+
+          <a class="visit__btn" href="contact.html">VISIT US TODAY</a>
+        </div>
+
+        <div class="visit__media" aria-label="Bakery highlights">
+          <!-- Left (wide) image -->
+          <img
+            class="visit__img visit__img--wide"
+            src="images/8.png"
+            alt="Fresh cookies on a tray"
+            loading="lazy"
+          />
+
+          <!-- Right (tall) image -->
+          <img
+            class="visit__img visit__img--tall"
+            src="images/2.png"
+            alt="Handcrafted cupcakes"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </section>
+
+
+    <!-- GALLERY GRID -->
+    <section id="gallery" class="section bakery-gallery" aria-label="Our Bakery Gallery">
+      <div class="container">
+        <h2 class="bakery-gallery-title">Our Bakery Gallery</h2>
+        <p class="bakery-gallery-subtitle">A glimpse into our daily craft and fresh creations.</p>
+
+        <div class="bakery-gallery-grid">
+          <!-- Left big (raspberry tarts) -->
+          <figure class="bg-item bg-1">
+            <img src="images/4.png" alt="Raspberry tarts" loading="lazy" />
+          </figure>
+
+          <!-- Top middle (use your available asset) -->
+          <figure class="bg-item bg-2">
+            <img src="images/2.png" alt="Fresh baked treats" loading="lazy" />
+          </figure>
+
+          <!-- Top right (cookies) -->
+          <figure class="bg-item bg-3">
+            <img src="images/9.png" alt="Cookie platter" loading="lazy" />
+          </figure>
+
+          <!-- Middle tall (caramel cupcake) -->
+          <figure class="bg-item bg-4">
+            <img src="images/6.png" alt="Caramel cupcake" loading="lazy" />
+          </figure>
+
+          <!-- Middle right (chocolate cupcake) -->
+          <figure class="bg-item bg-5">
+            <img src="images/1.png" alt="Chocolate cupcake" loading="lazy" />
+          </figure>
+
+          <!-- Bottom left (egg tarts) -->
+          <figure class="bg-item bg-6">
+            <img src="images/74.jpeg" alt="Fresh tarts" loading="lazy" />
+          </figure>
+
+          <!-- Bottom right (blueberry pastries) -->
+          <figure class="bg-item bg-7">
+            <img src="images/3.png" alt="Blueberry pastries" loading="lazy" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer (replace your existing footer with this) -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <!-- Brand -->
+        <div class="footer-brand">
+          <a class="footer-logo" href="index.html" aria-label="Bakery Home">
+            <img src="images/logo.png" alt="Bakery" />
+          </a>
+          <p>
+            Handcrafted with love since 2024. Your daily dose of fresh happiness,
+            baked from scratch with the finest ingredients to brighten every moment.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="contact.html">Find Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul class="footer-contact">
+            <li>123 Bakery Street, Food City</li>
+            <li><a href="mailto:info@bakery.com">info@bakery.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-bottom">
+        © 2024 Bakery Co. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+
+  <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
