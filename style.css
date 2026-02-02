@@ -1,13 +1,11 @@
-/* ===== ADD/REPLACE THESE STYLES IN YOUR CSS ===== */
-
 :root{
   --bg:#F9F5F0;
   --surface:#F1E8D9;
   --text:#2D2D2D;
   --heading:#4A2C1D;
 
-  --action:#7A4A35;        /* hero button */
-  --headerCta:#3A2720;     /* top right button (darker like screenshot) */
+  --action:#7A4A35;
+  --headerCta:#3A2720;
 
   --radius-xl:26px;
   --radius-lg:18px;
@@ -429,7 +427,7 @@ body{
 
 .visit__title {
   margin: 0 0 18px;
-  font-family: var(--font, "Times New Roman", Times, serif);
+  font-family: var(--font);
   font-size: clamp(28px, 3.2vw, 40px);
   font-weight: 700;
   color: var(--heading, #4A2C1D);
@@ -438,7 +436,7 @@ body{
 
 .visit__text {
   margin: 0 0 28px;
-  font-family: var(--font, "Times New Roman", Times, serif);
+  font-family: var(--font);
   font-size: clamp(16px, 1.35vw, 18px);
   line-height: 1.85;
   color: var(--text, #2D2D2D);
@@ -456,7 +454,7 @@ body{
   color: #fff;
   text-decoration: none;
 
-  font-family: var(--font, "Times New Roman", Times, serif);
+  font-family: var(--font);
   font-size: 14px;
   letter-spacing: 0.6px;
   text-transform: uppercase;
@@ -697,6 +695,8 @@ html.dark .product-card{
   object-fit: cover;
 }
 .product-body{
+  display: flex;
+  flex-direction: column;
   padding: 14px;
 }
 .product-title{
@@ -713,13 +713,33 @@ html.dark .product-card{
   font-weight: 900;
   font-size: 13px;
   padding: 6px 10px;
+  width: auto;
+  max-width: fit-content;
   border-radius: 999px;
   border: 1px solid var(--stroke);
   color: var(--heading);
   background: rgba(241,232,217,0.65);
 }
+.buy-button{
+  display:inline-block;
+  align-self: center;
+  text-decoration: none;
+  font-weight: 900;
+  font-size: 20px;
+  font-family: var(--font);
+  padding: 8px 23px;
+  border-radius: 999px;
+  border: none;
+  color: #ffffff;
+  background: var(--action);
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+.buy-button:hover {
+  background-color: #6c4300;
+}
 html.dark .product-tag{
-  background: rgba(30,23,19,0.65);
+  background: rgba(89, 72, 61, 0.65);
 }
 .product-card.is-hidden{
   display:none;
